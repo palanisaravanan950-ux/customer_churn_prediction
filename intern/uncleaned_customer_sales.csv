@@ -1,0 +1,16 @@
+Customer_ID,Name,Age,Gender,City,Purchase_Date,Product,Quantity,Price,Payment_Mode,Feedback
+101,avinesh,25,Male,Hyderabad,2023-01-12,Mobile,1,15000,Credit Card,Good
+102,Rahul,,Male,Bangalore,12/02/2023,Laptop,1,55000,Debit card,Excellent
+103,Anita,29,Female,Chennai,2023/03/05,Headphones,2,2000,UPI,good
+104,Suresh,45,Male,Delhi,05-04-2023,TV,1,45000,Cash,Average
+105,Meena,thirty,Female,Mumbai,2023-05-18,Washing Machine,1,30000,CreditCard,Very Good
+106,John,34,Male,,2023-06-10,Mobile,2,15000,UPI,
+107,Riya,22,Female,Pune,10-07-23,Smart Watch,1,8000,Debit Card,Excellent
+108,Amit,38,Male,Kolkata,2023-08-01,Laptop,one,60000,credit card,Good
+109,Neha,27,Female,Chennai,2023-08-15,Mobile,1,14000,UPI,good
+110,Rahul,,Male,Bangalore,12/02/2023,Laptop,1,55000,Debit card,Excellent
+111,Pooja,31,Female,Delhi,2023/09/05,Headphones,3,2500,Cash,Ok
+112,Kiran,29,Male,Hyderabad,2023-10-12,TV,,48000,UPI,Bad
+113,Sunita,41,Female,Mumbai,15-11-2023,Refrigerator,1,52000,CREDIT CARD,Very good
+114,Vikram,35,Male,Pune,2023-12-01,Mobile,1,15000,UPI,Excellent!!
+115,Anil,28,Male,Bangalore,2023-12-15,,1,12000,Cash,

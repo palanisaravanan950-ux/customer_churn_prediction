@@ -1,0 +1,101 @@
+Age,Gender,Income,Education_Level,Marital_Status,Years_of_Experience,Purchased
+56,Male,23748,High School,Married,0,0
+46,Female,33545,High School,Single,33,0
+32,Female,86199,PhD,Single,31,0
+25,Female,54766,PhD,Married,24,1
+38,Male,93530,Graduate,Single,0,0
+56,Female,81087,High School,Married,15,0
+36,Male,88840,Graduate,Single,4,1
+40,Male,74384,High School,Married,21,1
+28,Female,71005,High School,Single,28,0
+28,Female,66576,PhD,Married,2,1
+41,Male,59353,PhD,Single,11,1
+53,Male,82003,Postgraduate,Married,25,0
+57,Female,72733,PhD,Married,15,1
+41,Female,85318,Postgraduate,Single,21,0
+20,Female,43664,Postgraduate,Single,28,1
+39,Male,87172,Postgraduate,Married,13,0
+19,Male,46736,Postgraduate,Single,27,0
+41,Male,20854,Postgraduate,Married,4,0
+47,Male,58623,Graduate,Single,29,1
+55,Male,27392,PhD,Married,4,0
+19,Male,75680,Postgraduate,Married,11,1
+38,Female,66717,High School,Married,15,0
+50,Male,70859,PhD,Married,25,0
+29,Male,46309,PhD,Married,25,1
+39,Male,83734,Postgraduate,Married,20,0
+42,Female,90467,Graduate,Single,32,0
+44,Male,72662,Postgraduate,Single,29,1
+59,Male,32688,Graduate,Single,22,0
+45,Female,45342,High School,Married,9,0
+33,Male,57157,PhD,Married,4,0
+32,Male,87863,High School,Married,33,0
+20,Male,72083,Graduate,Married,30,1
+54,Male,85733,Graduate,Single,9,1
+24,Male,54698,High School,Single,18,0
+38,Female,42671,Graduate,Married,31,1
+26,Female,45184,High School,Single,0,0
+56,Female,62107,PhD,Single,4,1
+35,Male,71663,High School,Married,3,0
+21,Male,35708,PhD,Single,15,0
+42,Male,69811,High School,Married,23,0
+31,Female,22811,Graduate,Single,15,0
+26,Male,76250,High School,Married,1,0
+43,Male,92082,Graduate,Married,27,0
+19,Female,54754,High School,Married,31,1
+37,Male,31411,High School,Married,26,0
+45,Female,22911,Postgraduate,Single,19,1
+24,Female,87270,Graduate,Married,23,0
+25,Female,28680,Postgraduate,Married,11,1
+52,Male,91295,Graduate,Married,34,1
+31,Male,31111,Postgraduate,Single,32,1
+34,Male,57504,PhD,Married,32,0
+53,Male,21802,High School,Single,11,0
+57,Male,28155,Graduate,Married,2,1
+21,Male,93656,Graduate,Single,0,0
+19,Male,59384,High School,Single,32,1
+23,Female,67254,Graduate,Married,9,0
+59,Male,41918,Graduate,Single,28,1
+21,Female,80713,Postgraduate,Married,12,1
+46,Male,50306,Graduate,Married,11,0
+35,Male,36646,PhD,Married,30,1
+43,Male,66843,PhD,Single,1,0
+51,Female,36371,High School,Single,34,1
+27,Female,97371,Graduate,Married,22,1
+53,Female,22049,High School,Married,16,0
+31,Female,51616,PhD,Single,25,0
+48,Male,40932,Graduate,Married,7,0
+32,Female,49855,Graduate,Married,28,1
+25,Male,81434,High School,Married,25,0
+31,Male,92694,PhD,Single,9,1
+40,Female,63016,Graduate,Single,25,1
+57,Female,27400,High School,Single,33,0
+38,Female,62642,PhD,Married,6,0
+33,Female,35151,High School,Married,3,1
+35,Female,71407,Postgraduate,Married,10,1
+41,Female,86690,Graduate,Single,28,0
+43,Female,24499,Postgraduate,Married,24,0
+42,Female,26295,PhD,Married,20,0
+58,Male,79040,Postgraduate,Married,9,0
+46,Female,32183,Postgraduate,Married,8,0
+32,Female,49299,PhD,Single,23,1
+18,Male,32874,High School,Single,34,1
+42,Female,52711,Postgraduate,Married,34,1
+24,Male,25539,High School,Single,17,1
+26,Male,73351,Postgraduate,Single,31,0
+41,Female,81267,High School,Married,23,0
+18,Male,68354,PhD,Married,22,0
+25,Male,22557,Postgraduate,Single,31,1
+41,Male,58360,PhD,Married,11,1
+28,Male,22200,Postgraduate,Single,12,0
+34,Female,88497,PhD,Married,22,0
+25,Male,66975,PhD,Single,24,1
+52,Female,41357,Postgraduate,Married,34,1
+52,Male,97505,Postgraduate,Single,29,0
+50,Male,22869,Postgraduate,Single,16,0
+22,Male,81135,Graduate,Single,19,1
+59,Male,70108,High School,Married,24,0
+56,Female,58467,Graduate,Single,21,0
+58,Female,43328,Graduate,Single,12,0
+45,Male,23987,PhD,Married,18,1
+24,Male,78871,Postgraduate,Married,11,1
